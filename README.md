@@ -19,17 +19,11 @@
 
 ## 🌐 About Me | 关于我
 
-**Hi, I'm TechABJ (理工阿白菌).**
+你好，我是 TechABJ（理工阿白菌）。我做桌面 AI 工具，也做机器人、嵌入式系统和机械原型。喜欢把 CAD、电子、代码和实验连起来，把设计做到能测试、能复现、能继续改。我也参与 ZeroToHand Studio（赋形造物工作室）建设和学生工程团队指导。
 
-I'm an interdisciplinary engineering practitioner, maker, and team builder working across robotics, mechanical design, materials, and artificial intelligence. I enjoy connecting engineering disciplines—from CAD modeling and mechanical systems to embedded electronics, additive manufacturing, and intelligent software—to turn ideas into practical prototypes and working solutions.
+Hi, I'm TechABJ. I build desktop AI tools, embedded systems, and robotic prototypes. I bring CAD, electronics, code, and experiments together to make designs that can be tested, reproduced, and improved. I also help build ZeroToHand Studio and mentor student engineering teams.
 
-My experience also includes leading student innovation teams and coordinating interdisciplinary projects. I value both sides of engineering: building the technical system and creating the collaborative environment that helps people develop ideas into tangible outcomes.
-
-你好，我是 **TechABJ（理工阿白菌）**。
-
-我是一名跨学科工程实践者，长期关注机器人、机械设计、材料与人工智能，并参与科创团队建设和项目组织。技术实践覆盖机械结构与参数化建模、电子与嵌入式系统、增材制造、工程仿真及智能软件等方向。
-
-我既关注具体工程问题如何通过设计、建模、编程和实验得到解决，也重视团队协作与项目推进，希望把不同技术领域连接起来，让想法逐步成为可验证、可迭代的工程成果。
+**从这里开始 / Start here:** [TechCode](https://github.com/Zeruik/TechCode) · [TechPaper](https://github.com/Zeruik/TechPaper) · [AeroTrace P4](https://github.com/Zeruik/AeroTrace-P4) · [ZTH Design Studio](https://github.com/Zeruik/zth-design-studio)
 
 ---
 
@@ -249,7 +243,9 @@ Material selection, print parameters, multi-material workflows, hotend switching
 
 | 项目 / Project | 用途 / Purpose | 源码与版本 / Source and releases |
 |---|---|---|
-| ZTH-IDF | 微控制器开发与通信 / MCU development and communication | [Repository (access required)](https://github.com/Zeruik/zth-idf) · [Releases (access required)](https://github.com/Zeruik/zth-idf/releases) |
+| TechCode | 桌面 AI 编程工作台：本地与云端模型、多智能体协作、可复用技能 / Desktop AI coding workspace with local and cloud models, multi-agent collaboration, and reusable skills | [Source](https://github.com/Zeruik/TechCode) · [Download](https://github.com/Zeruik/TechCode/releases/latest) |
+| TechPaper | Windows 离线论文审阅：高亮报告与 Word 修订副本 / Offline paper review for Windows with highlighted reports and revised DOCX copies | [Source](https://github.com/Zeruik/TechPaper) · [Preview releases](https://github.com/Zeruik/TechPaper/releases) |
+| AeroTrace P4 | ESP32-P4 七寸触屏上的交互风洞演示 / Interactive wind-tunnel demo on a 7-inch ESP32-P4 touchscreen | [Source & setup](https://github.com/Zeruik/AeroTrace-P4) |
 | ZTH Design Studio | 离线平面设计 / Offline graphic design | [Source](https://github.com/Zeruik/zth-design-studio) · [Releases](https://github.com/Zeruik/zth-design-studio/releases) |
 | ZTH Studio Desk | 学习与工程工作空间 / Learning and engineering workspace | [Source](https://github.com/Zeruik/zth-studio-desk) · [Releases](https://github.com/Zeruik/zth-studio-desk/releases) |
 | ZTH Screen Studio | ESP32 屏幕工程 / ESP32 display projects | [Source](https://github.com/Zeruik/zth-screen-studio) · [Releases](https://github.com/Zeruik/zth-screen-studio/releases) |
