@@ -8,12 +8,12 @@
 
 *Engineering across disciplines. Turning ideas into reality.*
 
+跨越学科边界，把想法变成现实。
+
 [![GitHub](https://img.shields.io/badge/GitHub-Zeruik-222222?style=flat-square&logo=github)](https://github.com/Zeruik)
 [![Profile Views](https://komarev.com/ghpvc/?username=Zeruik&style=flat-square&color=777777&label=PROFILE+VIEWS)](https://github.com/Zeruik)
 
 </div>
-
----
 
 ---
 
@@ -23,7 +23,44 @@
 
 Hi, I'm TechABJ. I build desktop AI tools, embedded systems, and robotic prototypes. I bring CAD, electronics, code, and experiments together to make designs that can be tested, reproduced, and improved. I also help build ZeroToHand Studio and mentor student engineering teams.
 
-**从这里开始 / Start here:** [TechCode](https://github.com/Zeruik/TechCode) · [TechPaper](https://github.com/Zeruik/TechPaper) · [AeroTrace P4](https://github.com/Zeruik/AeroTrace-P4) · [ZTH Design Studio](https://github.com/Zeruik/zth-design-studio)
+**从这里开始 / Start here:** [Rove](https://github.com/Zeruik/rove-runtime) · [TechCode](https://github.com/Zeruik/TechCode) · [Forge](https://github.com/Zeruik/Forge-CAD) · [Kinet](https://github.com/Zeruik/Kinet)
+
+---
+
+## 🚀 Personal engineering projects | 个人工程项目
+
+I am developing a set of independent tools across robotics, AI-assisted engineering, and reproducible research. Each project has its own repository, versioning, documentation, and validation scope.
+
+我正在推进一系列独立的机器人、AI 辅助工程与科研复现工具。每个项目拥有独立仓库、版本、文档和验证记录，与工作室产品区分。
+
+| Project / 项目 | Purpose / 用途 | Try it / 了解项目 |
+|:--|:--|:--|
+| **Rove Runtime** | Robotics middleware with versioned observation, subscription and experimental prediction, resource and result mechanisms; selected ROS 1/2 interfaces tested. / 机器人中间件：版本化观测与订阅，探索预测、资源决策和结果复用机制，已验证部分 ROS 1/2 接口。 | [Project / 仓库](https://github.com/Zeruik/rove-runtime) · [中文入门](https://github.com/Zeruik/rove-runtime/blob/main/docs/START.zh-CN.md) · [English starter](https://github.com/Zeruik/rove-runtime/blob/main/docs/START.md) |
+| **TechCode** | Desktop AI coding workspace, delegated tasks and evidence-aware recovery. / 桌面 AI 编程工作台、任务协同与可核验的恢复机制。 | [Project / 仓库](https://github.com/Zeruik/TechCode) · [Releases / 发行版](https://github.com/Zeruik/TechCode/releases) |
+| **Forge** | Offline editable parametric CAD with dimension review and STEP/STL verification. / 离线可编辑参数化 CAD，尺寸审核及 STEP/STL 核验。 | [Project / 仓库](https://github.com/Zeruik/Forge-CAD) · [Releases / 发行版](https://github.com/Zeruik/Forge-CAD/releases) |
+| **Kinet** | Offline multimodal data, time alignment, recording and replay for robotics research. / 面向机器人研究的离线多模态数据、时间对齐、记录与回放。 | [Project / 仓库](https://github.com/Zeruik/Kinet) · [Releases / 发行版](https://github.com/Zeruik/Kinet/releases) |
+| **Verid** | Evidence-linked research records, claim verification and scoped reproducibility. / 关联原始证据的科研记录、声明核验及限定范围复算。 | [Project / 仓库](https://github.com/Zeruik/verid) · [Releases / 发行版](https://github.com/Zeruik/verid/releases) |
+| **Eidra** | Experimental contract-aware language and tooling, source-available evaluation preview. / 实验性契约感知编程语言及工具链，公开源码评估预览。 | [Project / 仓库](https://github.com/Zeruik/eidra-lang) |
+| **MotriLoom · 融训** | Guided multimodal data preparation and PyTorch training workflow for educators; starter preview. / 面向教师的多模态数据准备及 PyTorch 训练工作流，入门预览。 | [Project / 仓库](https://github.com/Zeruik/motriloom) · [Releases / 发行版](https://github.com/Zeruik/motriloom/releases) |
+| **Vekiro · 维刻** | Robotics workbench for URDF configuration, observation, analysis and simulation replay. / 面向 URDF 配置、观测、数据分析和仿真回放的机器人工作台。 | [Project / 仓库](https://github.com/Zeruik/vekiro) · [Releases / 发行版](https://github.com/Zeruik/vekiro/releases) |
+
+These are evolving engineering projects. Preview releases, research prototypes, simulated validation, and production-ready capabilities are distinct. Please refer to each repository's compatibility matrix, license, and verified release assets.
+
+这些项目持续开发中。预览版本、科研原型、仿真验证与成熟功能并不等同；具体兼容范围、许可和可下载附件以各仓库说明为准。
+
+---
+
+## 🤝 Selected upstream contributions | 已合入的外部开源贡献
+
+A selection of accepted pull requests, including AI-assisted implementation and testing. These are upstream contributions, not maintainer or collaborator privileges.
+
+下列为已经被上游项目合入的部分 PR，使用 AI 辅助实现与验证。贡献者身份不等同于项目维护权限。
+
+| Upstream / 上游项目 | Contribution / 贡献 | Merged PR / 已合入 |
+|:--|:--|:--|
+| OLO | JSON editor error association and accessibility / JSON 编辑器错误关联与无障碍 | [#727](https://github.com/olo-labs/olo/pull/727) |
+| GenOffice | Selected-page print orientation correction / 指定页打印方向修正 | [#3416](https://github.com/genspark-ai/genoffice/pull/3416) |
+| Mesa | Dashboard run state and clear board-comment behavior / 仪表板任务状态与看板评论行为说明 | [#67](https://github.com/msoedov/mesa/pull/67) · [#87](https://github.com/msoedov/mesa/pull/87) |
 
 ---
 
@@ -239,12 +276,10 @@ Material selection, print parameters, multi-material workflows, hotend switching
 
 ## 🚀 Selected Projects & Initiatives | 项目与实践方向
 
-### 开源工具入口 | Open source tools
+### 工作室与其他公开项目 | Studio and other public projects
 
 | 项目 / Project | 用途 / Purpose | 源码与版本 / Source and releases |
 |---|---|---|
-| TechCode | 桌面 AI 编程工作台：本地与云端模型、多智能体协作、可复用技能 / Desktop AI coding workspace with local and cloud models, multi-agent collaboration, and reusable skills | [Source](https://github.com/Zeruik/TechCode) · [Download](https://github.com/Zeruik/TechCode/releases/latest) |
-| TechPaper | Windows 离线论文审阅：高亮报告与 Word 修订副本 / Offline paper review for Windows with highlighted reports and revised DOCX copies | [Source](https://github.com/Zeruik/TechPaper) · [Preview releases](https://github.com/Zeruik/TechPaper/releases) |
 | AeroTrace P4 | ESP32-P4 七寸触屏上的交互风洞演示 / Interactive wind-tunnel demo on a 7-inch ESP32-P4 touchscreen | [Source & setup](https://github.com/Zeruik/AeroTrace-P4) |
 | ZTH Design Studio | 离线平面设计 / Offline graphic design | [Source](https://github.com/Zeruik/zth-design-studio) · [Releases](https://github.com/Zeruik/zth-design-studio/releases) |
 | ZTH Studio Desk | 学习与工程工作空间 / Learning and engineering workspace | [Source](https://github.com/Zeruik/zth-studio-desk) · [Releases](https://github.com/Zeruik/zth-studio-desk/releases) |
